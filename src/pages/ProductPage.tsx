@@ -75,7 +75,7 @@ export default function ProductPage() {
         setPhotos(Array.from(new Set(gallery)));
 
         const categoryName = Array.isArray(data.categories) ? data.categories[0]?.nom : data.categories?.nom;
-        const base = 'https://endearing-buttercream-7c5914.netlify.app';
+        const base = 'https://kin-friperie.netlify.app';
         const price = Number(data.prix || 0);
         const inStock = Number(data.stock || 0) > 0;
         const desc = (data.description || `Achetez ${data.nom} chez KIN FRIPERIE a Kinshasa. Livraison rapide.`)

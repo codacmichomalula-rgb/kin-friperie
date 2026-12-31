@@ -15,4 +15,4 @@ Disallow: /fournisseur
 Disallow: /auth/
 Disallow: /completer
 
-Sitemap: https://endearing-buttercream-7c5914.netlify.app/sitemap.xml
+Sitemap: https://kin-friperie.netlify.app/sitemap.xml

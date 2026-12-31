@@ -86,7 +86,7 @@ export default function CataloguePage() {
   const hasFilters = Boolean(catalogueId || categorieId || query);
 
   useEffect(() => {
-    const base = 'https://endearing-buttercream-7c5914.netlify.app';
+    const base = 'https://kin-friperie.netlify.app';
     const desc = selectedCategory?.nom
       ? `Decouvrez les articles ${selectedCategory.nom} disponibles chez KIN FRIPERIE a Kinshasa.`
       : 'Parcourez le catalogue KIN FRIPERIE : vetements et pieces uniques a Kinshasa, livraison a domicile.';

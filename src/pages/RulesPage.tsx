@@ -55,7 +55,7 @@ export default function RulesPage() {
     applySeo({
       title: 'Regles de la boutique',
       description: 'Les regles de la communaute KIN FRIPERIE : respect, achats, contenus et signalement.',
-      url: 'https://endearing-buttercream-7c5914.netlify.app/regles',
+      url: 'https://kin-friperie.netlify.app/regles',
     });
   }, []);
 

@@ -32,7 +32,7 @@ export default function HomePage() {
       title: 'Friperie en ligne a Kinshasa',
       description:
         'KIN FRIPERIE - la boutique en ligne de friperie a Kinshasa. Decouvrez des pieces uniques, commandez et faites-vous livrer.',
-      url: 'https://endearing-buttercream-7c5914.netlify.app/',
+      url: 'https://kin-friperie.netlify.app/',
     });
   }, []);
 

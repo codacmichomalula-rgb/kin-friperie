@@ -59,7 +59,7 @@ export default function AboutPage() {
     applySeo({
       title: 'A propos',
       description: 'Decouvrez KIN FRIPERIE, la boutique en ligne de friperie a Kinshasa : notre mission, nos valeurs et la livraison a domicile.',
-      url: 'https://endearing-buttercream-7c5914.netlify.app/a-propos',
+      url: 'https://kin-friperie.netlify.app/a-propos',
     });
   }, []);
 

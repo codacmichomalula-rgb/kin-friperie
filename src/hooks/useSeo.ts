@@ -8,7 +8,7 @@
 };
 
 const SITE = 'KIN FRIPERIE';
-const BASE = 'https://endearing-buttercream-7c5914.netlify.app';
+const BASE = 'https://kin-friperie.netlify.app';
 const DEFAULT_DESC =
   'KIN FRIPERIE - la boutique en ligne de friperie a Kinshasa. Decouvrez des pieces uniques, commandez et faites-vous livrer.';
 const DEFAULT_IMAGE = `${BASE}/assets/og-image.png`;
