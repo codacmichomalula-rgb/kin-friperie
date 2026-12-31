@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Pages privées / comptes : inutile d'indexer
+Disallow: /cart
+Disallow: /panier
+Disallow: /profile
+Disallow: /commandes
+Disallow: /favoris
+Disallow: /adresses
+Disallow: /messages
+Disallow: /notifications
+Disallow: /parametres
+Disallow: /fournisseur
+Disallow: /auth/
+Disallow: /completer
+
+Sitemap: https://endearing-buttercream-7c5914.netlify.app/sitemap.xml
